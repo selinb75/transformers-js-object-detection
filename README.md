@@ -1,4 +1,4 @@
-# transformers-js-object-detection
+# Nesne Tespiti
 Browser-based object detection application using Hugging Face Transformers.js, DETR and RT-DETR deep learning models.
 #Object Detection with Transformers.js
 
