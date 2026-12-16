@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="favicon.ico">
+  <title>Nesne Bulucu</title>
+  <style>
+    /* GENEL SAYFA */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(135deg, #f8fafc, #eef2ff);
+      color: #1e293b;
+      line-height: 1.6;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-size: 16px;
+    }
+
+    /* BAŞLIK */
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 34px;
+      font-weight: 700;
+      color: #312e81;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #c7d2fe;
+    }
+
+    /* PARAGRAFLAR */
+    p {
+      color: #475569;
+      margin: 10px 0;
+    }
+
+    /* BUTON */
+    button {
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      background: linear-gradient(135deg, #6366f1, #4f46e5);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 22px;
+      margin-top: 14px;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.2);
+      transition: all 0.25s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #4f46e5, #4338ca);
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
+      transform: translateY(-2px);
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+
+    /* KART TASARIMI */
+    .kart {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 22px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .kart:hover {
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    /* SATIRLAR */
+    .satir {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 12px 0;
+    }
+
+    /* ETİKETLER */
+    .etiket {
+      width: 75px;
+      flex-shrink: 0;
+      color: #4f46e5;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    /* KÜÇÜK AÇIKLAMALAR */
+    .kucuk {
+      color: #94a3b8;
+      font-size: 13px;
+      font-style: italic;
+    }
+
+    /* GÖRSEL ALANI */
+    #sahne {
+      position: relative;
+      display: inline-block;
+      max-width: 100%;
+      margin-top: 18px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #f1f5f9;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+    }
+
+    #foto {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 14px;
+    }
+
+    #katman {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    /* TESPİT KUTULARI */
+    .kutu {
+      position: absolute;
+      border: 2px solid #ec4899;
+      background: rgba(236, 72, 153, 0.10);
+      box-sizing: border-box;
+      border-radius: 6px;
+    }
+
+    .kutu span {
+      position: absolute;
+      left: -2px;
+      top: -27px;
+      background: #db2777;
+      color: white;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 4px 9px;
+      border-radius: 5px 5px 5px 0;
+      white-space: nowrap;
+      box-shadow: 0 3px 8px rgba(219, 39, 119, 0.25);
+    }
+
+    /* TABLO */
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      margin-top: 16px;
+      font-size: 14px;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+
+    th,
+    td {
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 13px 12px;
+    }
+
+    td {
+      color: #334155;
+      background: white;
+    }
+
+    th {
+      color: #3730a3;
+      background: #eef2ff;
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background: #f8faff;
+    }
+
+    /* SELECT */
+    select {
+      font-family: inherit;
+      font-size: 15px;
+      color: #1e293b;
+      background: white;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 10px 14px;
+      cursor: pointer;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    select:hover {
+      border-color: #818cf8;
+    }
+
+    select:focus {
+      border-color: #4f46e5;
+      box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+    }
+
+    /* KLAVYE ERİŞİLEBİLİRLİĞİ */
+    button:focus-visible,
+    select:focus-visible {
+      outline: 3px solid #a5b4fc;
+      outline-offset: 3px;
+    }
+
+    /* MOBİL UYUMLULUK */
+    @media (max-width: 600px) {
+      body {
+        margin: 20px auto;
+        padding: 0 14px;
+        font-size: 15px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      .kart {
+        padding: 17px;
+      }
+
+      .satir {
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      table {
+        font-size: 12px;
+      }
+
+      th,
+      td {
+        padding: 9px 7px;
+      }
+
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Nesne Bulucu</h1>
+  <p class="kucuk">Bir fotoğraf seçin; model nesneleri bulsun, her birini kutuyla işaretlesin.</p>
+
+  <input type="file" id="dosya" accept="image/*">
+  <p id="durum">Henüz fotoğraf seçilmedi.</p>
+  <p id="model-durumu" class="kucuk">Model: yükleniyor...</p>
+
+  <div id="sahne" hidden>
+    <img id="foto" alt="Seçilen fotoğraf">
+    <div id="katman"></div>
+  </div>
+  <p id="boyut" class="kucuk"></p>
+
+  <div class="kart">
+    <div class="satir">
+      <span class="etiket">Model</span>
+      <select id="model-sec">
+        <option value="Xenova/detr-resnet-50">DETR-R50 · 43 MB · yavaş</option>
+        <option value="onnx-community/rtdetr_r18vd">RT-DETR-R18 · 22 MB · hızlı</option>
+      </select>
+    </div>
+    <div class="satir">
+      <span class="etiket">Eşik</span>
+      <input type="range" id="esik" min="0.5" max="0.95" step="0.05" value="0.5">
+      <b id="esik-deger">0.50</b>
+    </div>
+    <table id="liste">
+      <thead>
+        <tr>
+          <th>Nesne</th>
+          <th>Güven</th>
+        </tr>
+      </thead>
+      <tbody id="satirlar"></tbody>
+    </table>
+  </div>
+
+  <p id="ozet"></p>
+  <button id="tespit">Nesneyi Tespit Et</button>
+  <button id="temizle">Temizle</button>
+
+  <script src="script.js" type="module">  </script>
