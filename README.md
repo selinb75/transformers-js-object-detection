@@ -26,7 +26,7 @@ Model çıkarım işlemleri doğrudan tarayıcı üzerinde gerçekleştirilir.
 - Görsel boyutlarının gösterilmesi
 - Mobil uyumlu kullanıcı arayüzü
 
-##Kullanılan Modeller
+## Kullanılan Modeller
 
 | Model | Hugging Face |
 | --- | --- |
@@ -36,7 +36,7 @@ Model çıkarım işlemleri doğrudan tarayıcı üzerinde gerçekleştirilir.
 - DETR: Detection Transformer
 - RT-DETR: Real-Time Detection Transformer
 
-##Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 
 - HTML5
 - CSS3
@@ -54,7 +54,7 @@ Model çıkarım işlemleri doğrudan tarayıcı üzerinde gerçekleştirilir.
     ├── script.js
     └── README.md
 
-##Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 Bilgisayarınızda Node.js ve npm kurulu olmalıdır.
 
@@ -69,7 +69,7 @@ Tarayıcı üzerinden uygulamaya erişebilirsiniz.
 Model dosyalarının ilk yüklenmesi için internet bağlantısı
 gereklidir.
 
-##Kullanım
+## Kullanım
 
 1. Uygulamayı başlatın.
 2. Analiz etmek istediğiniz görseli yükleyin.
@@ -77,7 +77,7 @@ gereklidir.
 4. "Nesneyi Tespit Et" butonuna tıklayın.
 5. Tespit edilen nesneleri ve güven skorlarını inceleyin.
 
-##Projenin Amacı
+## Projenin Amacı
 
 Bilgisayarlı görü ve derin öğrenme modellerinin web
 uygulamalarına entegrasyonunu öğrenmek, önceden eğitilmiş
