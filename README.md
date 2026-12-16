@@ -2,7 +2,7 @@
 Browser-based object detection application using Hugging Face Transformers.js, DETR and RT-DETR deep learning models.
 #Object Detection with Transformers.js
 
-##Proje Hakkında
+## Proje Hakkında
 
 Bu proje, bilgisayarlı görü (Computer Vision) ve derin öğrenme
 (Deep Learning) teknolojileri kullanılarak geliştirilen web
