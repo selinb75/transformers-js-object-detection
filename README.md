@@ -65,8 +65,7 @@ npx live-server
 
 Tarayıcı üzerinden uygulamaya erişebilirsiniz.
 
-Model dosyalarının ilk yüklenmesi için internet bağlantısı
-gereklidir.
+
 
 ## Kullanım
 
