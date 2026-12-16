@@ -1,6 +1,6 @@
 # Nesne Tespiti
 Browser-based object detection application using Hugging Face Transformers.js, DETR and RT-DETR deep learning models.
-,,
+Hugging Face ve Transformers.js kullanılarak geliştirilen, derin öğrenme tabanlı web nesne tespit uygulaması. DETR ve RT-DETR modelleri ile görsellerdeki nesnelerin tespit edilmesi, sınıflandırılması ve güven skorlarıyla görselleştirilmesi.
 
 ## Proje Hakkında
 
@@ -83,4 +83,5 @@ Bilgisayarlı görü ve derin öğrenme modellerinin web
 uygulamalarına entegrasyonunu öğrenmek, önceden eğitilmiş
 nesne tespit modellerini kullanmak ve model çıktılarını
 görselleştirmek.
+<img width="1917" height="983" alt="Ekran görüntüsü 2026-12-16 212731" src="https://github.com/user-attachments/assets/36f109e9-6be2-4489-941f-2615cb75bea7" />
 
