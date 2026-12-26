@@ -91,4 +91,5 @@ görselleştirmek.
 - [Halil İbrahim Soydan](https://github.com/ibrahimhalilsoydan)
 - [Yusuf Koç](https://github.com/YusufKOC2022)
 - [Ali Cansu](https://github.com/)
+- [Rümeysa Aydın](https://github.com/)
 
