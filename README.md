@@ -83,3 +83,12 @@ nesne tespit modellerini kullanmak ve model çıktılarını
 görselleştirmek.
 <img width="1917" height="983" alt="Ekran görüntüsü 2026-12-16 212731" src="https://github.com/user-attachments/assets/36f109e9-6be2-4489-941f-2615cb75bea7" />
 
+**Katkı Sağlayanlar:**
+
+- [Muhammet Öztürk](https://github.com/MuhammetOzturk)
+- [Selin Bıçakçı](https://github.com/selinb75)
+- [Semih Altınay](https://github.com/semihaltinay)
+- [Halil İbrahim Soydan](https://github.com/ibrahimhalilsoydan)
+- [Yusuf Koç](https://github.com/YusufKOC2022)
+- [Ali Cansu](https://github.com/)
+
